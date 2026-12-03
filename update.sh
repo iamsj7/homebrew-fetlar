@@ -21,11 +21,6 @@ class Fetlar < Formula
   homepage "https://fetlar.dev"
   license "Apache-2.0"
 
-  livecheck do
-    url "https://fetlar.dev/dl/latest.txt"
-    regex(/^v?(\\d+(?:\\.\\d+)+)\$/i)
-  end
-
   on_macos do
     on_arm do
       url "https://fetlar.dev/dl/$V/fetlar-v$V-aarch64-apple-darwin.tar.gz"
