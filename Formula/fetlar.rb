@@ -1,8 +1,12 @@
 class Fetlar < Formula
   desc "Read, write, compare and search Word, Excel and PowerPoint files"
   homepage "https://fetlar.dev"
-  version "0.6.0"
   license "Apache-2.0"
+
+  livecheck do
+    url "https://fetlar.dev/dl/latest.txt"
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
 
   on_macos do
     on_arm do
@@ -24,11 +28,6 @@ class Fetlar < Formula
       url "https://fetlar.dev/dl/0.6.0/fetlar-v0.6.0-x86_64-unknown-linux-musl.tar.gz"
       sha256 "5260d47bdfc4879d73ae67aed70cd27e343a612ffcb4448374e37982c5c88ca0"
     end
-  end
-
-  livecheck do
-    url "https://fetlar.dev/dl/latest.txt"
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
   end
 
   def install

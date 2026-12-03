@@ -19,8 +19,12 @@ cat > Formula/fetlar.rb <<RUBY
 class Fetlar < Formula
   desc "Read, write, compare and search Word, Excel and PowerPoint files"
   homepage "https://fetlar.dev"
-  version "$V"
   license "Apache-2.0"
+
+  livecheck do
+    url "https://fetlar.dev/dl/latest.txt"
+    regex(/^v?(\\d+(?:\\.\\d+)+)\$/i)
+  end
 
   on_macos do
     on_arm do
@@ -42,11 +46,6 @@ class Fetlar < Formula
       url "https://fetlar.dev/dl/$V/fetlar-v$V-x86_64-unknown-linux-musl.tar.gz"
       sha256 "$(sum x86_64-unknown-linux-musl)"
     end
-  end
-
-  livecheck do
-    url "https://fetlar.dev/dl/latest.txt"
-    regex(/^v?(\\d+(?:\\.\\d+)+)\$/i)
   end
 
   def install
