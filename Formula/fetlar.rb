@@ -5,23 +5,23 @@ class Fetlar < Formula
 
   on_macos do
     on_arm do
-      url "https://fetlar.dev/dl/0.6.0/fetlar-v0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3de31292f8dd9502825fa2403597472ccf93418a7b64259b29df06acb64f8899"
+      url "https://fetlar.dev/dl/0.7.1/fetlar-v0.7.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a686d6f2672ee3314bc862380ba55dbb373e60def399b8ebbfc508f91fe5b2d4"
     end
     on_intel do
-      url "https://fetlar.dev/dl/0.6.0/fetlar-v0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "9be1078135e4e02ea6b7ed8c9faf1cf5cafc81a07c3572b650cf2a18081f26ac"
+      url "https://fetlar.dev/dl/0.7.1/fetlar-v0.7.1-x86_64-apple-darwin.tar.gz"
+      sha256 "71974a724b80312f08f7b8c045b634f0b3e225accb5d0c2f000eec3ed8d9d332"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://fetlar.dev/dl/0.6.0/fetlar-v0.6.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "57567d654b034a78e7071f48b453e03c5055668537b37361c01c011b6c7ad2cf"
+      url "https://fetlar.dev/dl/0.7.1/fetlar-v0.7.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3bb28f3f51b877e0894672ed23a8c897ec24901779aa2e94b7fdff2fcd225602"
     end
     on_intel do
-      url "https://fetlar.dev/dl/0.6.0/fetlar-v0.6.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5260d47bdfc4879d73ae67aed70cd27e343a612ffcb4448374e37982c5c88ca0"
+      url "https://fetlar.dev/dl/0.7.1/fetlar-v0.7.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "fed6330b888dcc85516cca72f3941fef5e567be2d7b2252b2d7d456b463bd0ed"
     end
   end
 
